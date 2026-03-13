@@ -1,0 +1,9 @@
+{
+  "name": "app-efimera-diego",
+  "version": "1.0.0",
+  "description": "Prueba de ambiente efímero para la uni",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
